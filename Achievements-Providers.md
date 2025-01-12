@@ -1,5 +1,5 @@
 
-# Achievements Provider Research
+# Achievements Provider
 
 ## 1. Overview
 - **Purpose:** This page explores potential game achievement providers, their features and how easy is it to integrate given a customers consent.  
