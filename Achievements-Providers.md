@@ -18,7 +18,8 @@
 - **Features:** _Web interface to read user achievements, workflow to get a users consent._  
 - **Pricing:** _Free_  
 - **Pros:** _Major PC gaming platform, has a web api, workflow to get a users consent to access the data._  
-- **Cons:** _N/A_  
+- **Cons:** _N/A_
+[Steam Research]()
 
 ### 3.2 GOG
 - **Website/Docs:** [Link](https://gogapidocs.readthedocs.io/en/latest/index.html)  
